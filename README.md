@@ -1,2 +1,2 @@
 # Netflix Movies and TV Shows Data Analysis
-Exploratory Data Analysis of Movie Dataset using Python, Pandas, Matplotlib and Seaborn.
+This dataset contains information about Netflix movies and TV shows, including titles, genres, ratings, popularity, release dates, and other important details. 
